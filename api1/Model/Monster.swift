@@ -24,6 +24,7 @@ struct Monster: Hashable, Codable {
     var desc: String?
     var xp: Int
     var armor_class: [ArmorClass]
+    var image: String
 }
 
 struct ArmorClass: Hashable, Codable {
